@@ -1,4 +1,4 @@
-\# CareerPilotAI 🚀
+\# Unified Talent Intelligence Platform (UTIP) 🚀
 
 
 
@@ -10,7 +10,7 @@ AI-Powered Career Guidance Platform that helps students and job seekers improve 
 
 
 
-CareerPilotAI is a full-stack web application designed to provide personalized career guidance and AI-powered career services.
+Unified Talent Intelligence Platform (UTIP) is a full-stack web application designed to provide personalized career guidance and AI-powered career services.
 
 
 
